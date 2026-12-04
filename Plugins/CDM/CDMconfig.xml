@@ -3,7 +3,7 @@
 	<rate ops="40" />
 	<rateLvo ops="10" />
 	<expiredCtot time="25" />
-	<realMode mode="true" />
+	<realMode mode="false" />
 	<bmi mode="false" />
 	<pilotTobt mode="true" />
 	<autoAtot mode="true" />
